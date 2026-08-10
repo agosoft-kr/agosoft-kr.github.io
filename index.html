@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agosoft — 아고소프트</title>
+<meta name="description" content="Agosoft(아고소프트)는 한국의 경조사 문화를 위한 소프트웨어를 만듭니다. 경조사 관리 앱 '이음'을 개발·운영하고 있습니다.">
+<meta property="og:title" content="Agosoft — 아고소프트">
+<meta property="og:description" content="한국의 경조사 문화를 위한 소프트웨어를 만듭니다.">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --ink:#2b2620; --muted:#6e6759; --primary:#8f6852; --gold:#9c7c4a;
+    --bg:#f7f4ef; --card:#fffdf9; --line:#e8e2d8;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --ink:#efe9e0; --muted:#a89f92; --bg:#201d19; --card:#2a2620; --line:#3a352d; }
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    font-family:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Segoe UI','Malgun Gothic',sans-serif;
+    background:var(--bg); color:var(--ink); line-height:1.65; word-break:keep-all;
+  }
+  .wrap{max-width:720px;margin:0 auto;padding:0 24px}
+  header{padding:72px 0 40px}
+  .logo{font-size:28px;font-weight:700;letter-spacing:-.02em}
+  .logo small{display:block;font-size:14px;font-weight:500;color:var(--muted);margin-top:4px}
+  .rule{height:1px;background:linear-gradient(90deg,var(--gold),transparent);width:120px;margin:28px 0}
+  section{padding:28px 0}
+  h2{font-size:15px;font-weight:600;color:var(--primary);margin-bottom:12px;letter-spacing:.02em}
+  p{color:var(--ink);font-size:16px}
+  .muted{color:var(--muted);font-size:14px}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:24px;margin-top:8px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 4px 16px rgba(0,0,0,.04);
+  }
+  .card h3{font-size:18px;font-weight:700;margin-bottom:6px}
+  .card p{font-size:15px;color:var(--muted)}
+  .card a.btn{
+    display:inline-block;margin-top:14px;padding:10px 18px;border-radius:10px;
+    background:var(--primary);color:#fff;text-decoration:none;font-size:14px;font-weight:600;
+  }
+  ul.contact{list-style:none}
+  ul.contact li{font-size:15px;margin-bottom:6px}
+  ul.contact a{color:var(--primary);text-decoration:none}
+  footer{padding:40px 0 56px;border-top:1px solid var(--line);margin-top:40px}
+  footer p{font-size:13px;color:var(--muted);line-height:1.9}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">Agosoft<small>아고소프트</small></div>
+    <div class="rule"></div>
+    <p>한국의 경조사 문화를 위한 소프트웨어를 만듭니다.<br>
+    <span class="muted">축하와 위로의 마음이 잘 전해지도록, 작지만 단단한 도구를 짓습니다.</span></p>
+  </header>
+
+  <section>
+    <h2>서비스</h2>
+    <div class="card">
+      <h3>이음 — 마음을 잇다</h3>
+      <p>축의금·조의금 추천, 품앗이 가계부, 모바일 청첩장 공유와 마음 전하기까지 —
+      한국인의 경조사를 하나로 잇는 앱입니다. 회원가입 없이 쓸 수 있고,
+      모든 기록은 사용자 기기에만 저장됩니다.</p>
+      <a class="btn" href="https://shin-nyum.github.io/ieum/">이음 바로가기</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>연락처</h2>
+    <ul class="contact">
+      <li>이메일 — <a href="mailto:belief.park705@gmail.com">belief.park705@gmail.com</a></li>
+    </ul>
+    <p class="muted">서비스 이용 문의·제휴 제안을 환영합니다.</p>
+  </section>
+
+  <footer>
+    <p>
+      상호: 아고소프트(Agosoft)<br>
+      <a href="https://shin-nyum.github.io/ieum/privacy.html" style="color:var(--muted)">개인정보처리방침</a><br>
+      © 2026 Agosoft. All rights reserved.
+    </p>
+  </footer>
+</div>
+</body>
+</html>
